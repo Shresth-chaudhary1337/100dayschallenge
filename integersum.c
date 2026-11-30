@@ -9,6 +9,7 @@ int main()
     
     sum=a+b;
     printf("sum=%d",sum);
+    printf("hello aayan");
 
 }
 
